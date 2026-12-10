@@ -20,3 +20,6 @@ __pycache__/
 
 # os
 .DS_Store
+
+# large source assets — keep local, not in git
+content/*.pdf
