@@ -1,0 +1,22 @@
+# secrets — never commit
+.admin-key-*
+*.env
+.env.*
+
+# build artifacts
+infra/packaged.yaml
+infra/api.zip
+app/build/
+node_modules/
+__pycache__/
+*.pyc
+
+# impeccable runtime artifacts
+.impeccable/shots/
+.impeccable/mocks/
+.impeccable/questions/
+.impeccable/review/
+.impeccable/critique/
+
+# os
+.DS_Store
